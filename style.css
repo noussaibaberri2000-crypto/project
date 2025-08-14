@@ -1,0 +1,146 @@
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        
+        .container {
+            background-color: rosybrown;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .card {
+            background-color: aliceblue;
+            width: 70%;
+            height: 80%;
+            border-radius: 20px;
+            padding: 40px 80px;
+        }
+        
+        input {
+            width: 80%;
+            padding: 10px;
+        }
+        
+        #mybutton {
+            background-color: blue;
+            color: aliceblue;
+            padding: 10px;
+            border: none;
+            border-radius: 13px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: bold;
+        }
+        
+        .mylist {
+            width: 100%;
+            max-width: 800px;
+            /* ما يتعداش حجم معيّن على الشاشات الكبيرة */
+            height: auto;
+            /* نخلي الارتفاع يتأقلم مع المحتوى */
+            margin: 10px auto 0;
+            /* مسافة فوق وتوسيط في الوسط */
+            padding: 10px;
+            box-sizing: border-box;
+            /* باش الحواف padding تدخل في الحساب */
+        }
+        
+        .taskbare {
+            background-color: rgb(32, 175, 128);
+            width: 100%;
+            padding: 5px 5px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 1.7vh;
+            font-size: larger;
+            font-weight: bold;
+            border-radius: 13px;
+            transition: transform 0.3 ease, box-shadow 0, 3 ease;
+            cursor: pointer;
+        }
+        
+        .taskbare:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 6px 12px rgb(0, 0, 0, 0.2);
+        }
+        
+        .myli {
+            list-style: none;
+            width: 60%;
+            text-align: center;
+            padding: 5px 5px;
+            font-weight: 700;
+            color: aliceblue;
+        }
+        
+        .btns {
+            /* ياخذ كامل عرض العنصر الأب */
+            max-width: 400px;
+            /* ما يتعداش عرض معيّن */
+            display: flex;
+            flex-wrap: wrap;
+            /* يخلي الأزرار ينزلو تحت إذا ما كانش مكان */
+            justify-content: center;
+            gap: 5px;
+            /* مسافة بين الأزرار */
+            margin: auto;
+            /* توسيط */
+        }
+        
+        .deltbtn {
+            border: 3px solid red;
+            color: black;
+            border-radius: 13px;
+            padding: 5px 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+        .udpbtn {
+            border: 3px solid blue;
+            color: black;
+            border-radius: 13px;
+            padding: 5px 10px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+        .chkbtn {
+            border: 3px solid green;
+            color: black;
+            border-radius: 13px;
+            padding: 5px 10px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+        .errortask {
+            color: red;
+        }
+        /*.hide (إخفاء) يوحي إنه يخفي العنصر، لكن في كودك هو بالعكس — يخليه ظاهر وبنظام Flex.*/
+        
+        .hide {
+            display: none;
+        }
+        /*هذا الكلاس يخلي العنصر يُعرض كـ block element، يعني يبدأ في سطر جديد ويأخذ العرض الكامل المتاح (مثل <div> أو <p>).*/
+        
+        .play {
+            display: block;
+        }
+        /*input kfah taficha*/
+        
+        .outline {
+            border: 1px solid red;
+        }
+        
+        .greenchek {
+            background-color: green;
+            opacity: 0.6;
+        }
